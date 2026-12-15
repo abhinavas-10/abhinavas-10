@@ -158,7 +158,7 @@ TAP Academy, Bengaluru — Currently pursuing
 
 - 🌐 Portfolio: [abhinavas.vercel.app](https://abhinavas.vercel.app/)
 - 💼 LinkedIn: [Abhinav A S](https://www.linkedin.com/in/abhinav-a-s-korattiyil/)
-- 📄 Resume: [Download PDF](https://abhinavas.vercel.app/resume.pdf)
+- 📄 Resume: [Download PDF](https://drive.google.com/file/d/1uF7sGO2SrIq1CH5CwO1ubQ8S-Hr2q7Yn/view)
 - 💻 GitHub: [@abhinavas-10](https://github.com/abhinavas-10)
 - 📍 Bengaluru, India
 
